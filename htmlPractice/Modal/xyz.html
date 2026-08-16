@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="xyz.css">
+</head>
+<body>
+    <button id="btn" >Click me!</button>
+    <script>
+        var b = document.getElementById("btn");
+        b.addEventListener("mouseenter",()=>{
+            var num1 = Math.random()*300;
+            var pos1 = num1+"px";
+
+            var num2 = Math.random()*500;
+            var pos2 = num2+"px";
+
+            b.style.left = pos1;
+            b.style.top = pos2;
+            b.style.position = "fixed";
+        })
+    </script>
+</body>
+</html>

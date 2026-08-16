@@ -1,0 +1,148 @@
+body{
+    margin: 0px;
+}
+*{
+    font-family:Arial, Helvetica, sans-serif;
+}
+#A{
+    display: flex;
+    flex-wrap: nowrap;
+    margin-left:150px;
+    margin-top:-150px;
+}
+.div1{
+    background-color: black;
+    font-size: 50px;
+    color: white;
+    width:85px;
+    height: 70px;
+    text-align: center;
+    padding-top: 12px;
+    border-radius: 50%;
+}
+.div2{
+    font-size:50px;
+    padding-top: 19px;
+    margin-left: 10px;
+}
+.div3{
+    margin-left: 270px;
+    font-size: 25px;
+    margin-bottom: 50px;
+}
+#corner {
+    margin-top: 0px;
+    width: 500px;
+    height: 200px;
+}
+#form{
+    margin-left: 900px;
+    border:1px rgba(182, 182, 182, 0.418) solid;
+    padding-left:20px;
+    height:400px;
+    margin-right:40px;
+    margin-top:-500px;
+    margin-bottom:90px;
+    height: 490px;
+}
+#text{
+    font-size: 30px;
+    background-image: linear-gradient(340deg,rgb(255, 0, 255),orange);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color:transparent;
+    padding-top:35px;
+    margin-bottom: 20px;
+}
+#msg{
+    margin-top:20px;
+    width: 310px;
+    height: 90px;
+    color: gray;
+    font-size : 20px;
+    border:1px rgba(182, 182, 182, 0.418) solid;
+}
+#e{
+    margin-top:10px;
+    color: gray;
+    font-size: 20px;
+    text-align: center;
+    border:1px rgba(182, 182, 182, 0.418) solid;
+    margin-bottom:-30px;
+}
+#fname{
+    width: 170px;
+    height: 40px;
+    color: gray;
+    font-size: 20px;
+    border:1px rgba(182, 182, 182, 0.418) solid;
+}
+#lname{
+    width: 170px;
+    height: 40px;
+    color: gray;
+    font-size: 20px;
+    border:1px rgba(182, 182, 182, 0.418) solid;
+}
+#btn{
+    color: white;
+    margin-top: 20px;
+    width: 310px;
+    height: 40px;
+    font-size: 20px;
+    border-radius: 10px;
+    background-color: rgb(27, 155, 230);
+    border: none;
+}
+#e{
+    width: 310px;
+    height: 50px;
+    font-size: medium;
+    padding-left:10px;
+}
+#dd{
+    border:1px rgba(182, 182, 182, 0.418) solid;
+    height: 20px;
+    padding-top:10px;
+    padding-bottom:10px;
+    text-align: center;
+    width: 300px;
+    margin-top:50px;
+    color: gray;
+    font-size: 20px1
+}
+#c1{
+    height: 50px;
+    width:50px;
+    border-radius: 50%;
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 35px;
+}
+#l1{
+    margin-top:20px;
+    margin-left: -20px;;
+    width: 350px;
+    height: 5px;
+    border-radius:20px;
+    background-color: black;
+    font-size: 35px;
+    text-align: center;
+
+}
+#x1{
+    display: flex;
+    margin-left:250px;
+    margin-bottom: 70px;
+}
+#x2{
+    margin-top:30px;
+}
+#x3{
+    margin-top:30px;
+}
+#dropdown{
+    border:none;
+    color: rgba(128, 128, 128, 0.466);
+}

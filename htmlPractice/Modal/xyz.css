@@ -1,0 +1,15 @@
+
+#btn{
+    height: 50px;
+    width: 100px;
+    background-color: rgba(251, 255, 0, 0.459);
+    border: 1px solid black;
+    border-radius: 10px;
+    color: rgba(0, 0, 0, 0.527);
+    font-family: cursive;
+    margin: 30px;
+}
+#btn:hover{
+    width:0;
+    height: 0;
+}
