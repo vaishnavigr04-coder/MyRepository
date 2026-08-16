@@ -1,0 +1,53 @@
+*{
+    padding: 0;
+    margin: 0px;
+    font-family: 'Courier New', Courier, monospace;
+}
+body{
+    background-image: -webkit-image-set("https://img.freepik.com/free-photo/abstract-luxury-soft-red-background-christmas-valentines-layout-designstudioroom-web-template-business-report-with-smooth-circle-gradient-color_1258-101807.jpg?semt=ais_hybrid&w=740&q=80");
+    background-size: cover;
+}
+.form-logo {
+    width: 150px;
+    height: 150px;
+    animation: revealText 1.5s ease-out forwards; 
+}
+.form-logo img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.name{
+    color: rgb(255, 227, 166);
+}
+.form-header{
+    margin-top: 20px;
+    padding-bottom: 5px;
+    margin-bottom: 50px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    border-bottom: 1px solid rgb(255, 227, 166)
+}
+ .name {
+    white-space: nowrap;
+    font-family: courier New;
+    font-size: 32px;
+    font-weight: 300;
+    color: rgb(255, 227, 166);
+    animation: revealText 1.5s ease-out forwards; 
+    flex-grow: 1;
+    text-align: center;
+    padding: 15px 10px; 
+}
+table{
+    color: rgb(255, 227, 166);
+    font-size: 25px;
+    border: 1px solid rgb(255, 227, 166);
+}
+input{
+    background-color: transparent;
+    border: none;
+    color: rgb(255, 227, 166);
+}

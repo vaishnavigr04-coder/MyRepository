@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form</title>
+    <link rel="stylesheet" href="Form.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="BharatSugam.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="form-header">
+        <div class="form-logo">
+            <img src="Saraswatimata.png" alt="logo">
+        </div>
+        <div class="name"><i class="fa-solid fa-music"></i>Swarsangam Music Academy<i class="fa-solid fa-music"></i></div>
+    </div>
+
+    <form action="submit">
+    <table>
+        <tr>
+            <td>First Name</td>
+            <td><input type="text" id="first-name" required></td>
+        </tr>
+        <tr>
+            <td>Last Name</td>
+            <td><input type="text" id="last-name" required></td>
+        </tr>
+        <tr>
+            <td>Phone</td>
+            <td><input type="tel" id="no" required></td>
+        </tr>
+        <tr>
+            <td>City</td>
+            <td><input type="text" id="city" required></td>
+        </tr>
+        <tr>
+            <td>State</td>
+            <td><input type="text" id="state" required></td>
+        </tr>
+        <tr>
+            <td>DOB</td>
+            <td><input type="date" required></td>
+        </tr>
+        <tr>
+                <td>Any Previous Knowledge?</td>
+                <td><input type="checkbox" required id="yes-no">Yes</td>
+        </tr>
+        <tr>
+            <td>Subjects</td>
+            <td> 
+                <select name="sub" id="sub" required> 
+                    <option value="H">Harmonium</option>
+                    <option value="VC">Vocal-Classical</option>
+                    <option value="VL">Vocal-Light</option>
+                    <option value="T">Tabla</option>
+                    <option value="K">Keyboard</option>
+                    <option value="G">Guitar</option>
+                    <option value="B">Bharatnatyam</option>
+                    <option value="KT">Katthak</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>PassPort Photo</td>
+            <td><input type="file" id="photo"></td>
+        </tr>
+
+    </table>
+    </form>
+</body>
+</html>

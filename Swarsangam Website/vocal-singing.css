@@ -1,0 +1,53 @@
+body{
+    background-image:-webkit-image-set("https://entertainmentblogsy.in/wp-content/uploads/2025/09/indian-music-.png");
+    background-size:cover;
+    font-family: courier new;
+    font-size:25px;
+}
+.subject-name{
+    margin-left: 550px;
+    margin-bottom: 70px;
+    color: black;
+    width: fit-content
+}
+.teacher{
+    margin-bottom:80px;
+    margin-left: 500px;
+    font-weight: bolder;
+    color: black;
+    width: fit-content
+}
+.fees{
+    margin-bottom: 30px;
+    color:rgb(3, 3, 3);
+    margin-left: 0px;
+    font-weight: bolder;
+}
+.exams{
+    margin-bottom:50px;
+    color:black;
+    margin-left: 0px;
+    font-weight: bolder;
+    
+}
+.timings-days{
+    color:black;
+    margin-left: 0px;
+    font-weight: bolder;
+}
+.time{
+    margin-top: 40px;
+}
+.e{
+    margin-bottom: 10px;
+}
+.t{
+    margin-bottom:10px;
+    margin-left: 0px;
+}
+.exam5{
+    margin-bottom:30px;
+}
+.backgrd:hover{
+    background-color:rgba(210, 140, 140, 0.281);
+}

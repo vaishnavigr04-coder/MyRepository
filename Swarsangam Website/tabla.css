@@ -1,0 +1,59 @@
+body{
+    background-image:-webkit-image-set("https://earthmoments.com/cdn/shop/articles/tabla_1600x.jpg?v=1568735480");
+    background-size:cover;
+    font-family: courier new;
+    font-size:25px;
+}
+.subject-name{
+    margin-left: 550px;
+    margin-bottom: 70px;
+    color: black;
+    width: fit-content
+}
+.teacher{
+    margin-bottom:80px;
+    margin-left: 500px;
+    font-weight: bolder;
+    color: black;
+    width: fit-content
+}
+.fees{
+    margin-bottom: 90px;
+    color:black;
+    margin-left: 0px;
+    font-weight: bolder;
+    background-color: rgba(255, 255, 255, 0.168);
+    width: fit-content;
+}
+.exams{
+    /*margin-bottom:70px;*/
+    color:black;
+    margin-left: 0px;
+    font-weight: bolder;
+    background-color: rgba(255, 255, 255, 0.168);
+    width: fit-content;
+    
+}
+.timings-days{
+    color:black ;
+    margin-left: 0px;
+    font-weight: bolder;
+    background-color: rgba(255, 255, 255, 0.168);
+    width: fit-content;
+}
+.time{
+    margin-top: 40px;
+}
+.e{
+    margin-bottom: 50px;
+}
+.t{
+    margin-bottom:10px;
+    margin-left: 0px;
+}
+.exam5{
+    margin-bottom:30px;
+}
+.backgrd:hover{
+    background-color:rgba(255, 255, 255, 0.349);
+}
